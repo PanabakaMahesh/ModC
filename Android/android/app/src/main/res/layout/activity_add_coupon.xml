@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:text="Add Coupon"
+
+            android:textSize="24sp"/>
+
+        <EditText
+            android:id="@+id/etBrand"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:hint="Brand"
+
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/etCouponCode"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:hint="Coupon Code"
+
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/etOfferText"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:hint="Offer Text"
+
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/etExpiryDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Select Expiry Date"
+            android:focusable="false"
+            android:clickable="true"
+            android:inputType="none"/>
+
+        <Button
+            android:id="@+id/btnSaveCoupon"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:text="Save Coupon"
+
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

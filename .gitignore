@@ -1,0 +1,18 @@
+# Android
+
+.gradle
+.idea
+local.properties
+build
+captures
+.cxx
+
+# Node
+
+node_modules
+.env
+
+# OS
+
+.DS_Store
+Thumbs.db

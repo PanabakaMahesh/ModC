@@ -1,0 +1,61 @@
+flowchart TD
+
+Start([User Opens Shopping App])
+
+Browse[Browse Products]
+
+Checkout[Proceed To Checkout]
+
+CouponField[Tap Coupon Code Field]
+
+OpenKeyboard[Activate modC Keyboard]
+
+FetchCoupons[Fetch Available Coupons]
+
+Backend[Backend API]
+
+Database[(MongoDB)]
+
+DisplayCoupons[Display Relevant Coupons]
+
+SelectCoupon[Select Coupon]
+
+InsertCoupon[Insert Coupon Into Field]
+
+ApplyCoupon[Apply Coupon]
+
+RewardPoints[Reward Points Added]
+
+OrderPlaced[Complete Purchase]
+
+End([Checkout Successful])
+
+Start --> Browse
+
+Browse --> Checkout
+
+Checkout --> CouponField
+
+CouponField --> OpenKeyboard
+
+OpenKeyboard --> FetchCoupons
+
+FetchCoupons --> Backend
+
+Backend --> Database
+
+Database --> Backend
+
+Backend --> DisplayCoupons
+
+DisplayCoupons --> SelectCoupon
+
+SelectCoupon --> InsertCoupon
+
+InsertCoupon --> ApplyCoupon
+
+ApplyCoupon --> RewardPoints
+
+RewardPoints --> OrderPlaced
+
+OrderPlaced --> End
