@@ -1,18 +1,15 @@
 # Android
+Android/.gradle/
+Android/.idea/
+Android/.kotlin/
+Android/build/
+Android/local.properties
 
-.gradle
-.idea
-local.properties
-build
-captures
-.cxx
-
-# Node
-
-node_modules
-.env
+# Backend
+backend/node_modules/
+backend/.env
+backend/.vscode/
 
 # OS
-
 .DS_Store
 Thumbs.db
