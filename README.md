@@ -347,7 +347,7 @@ phases/
 Project developed by:
 
 - Manoj S K
-- Project Team Member
+- Panabaka Mahesh
 
 ---
 
